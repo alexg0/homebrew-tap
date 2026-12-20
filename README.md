@@ -5,6 +5,7 @@ Personal Homebrew tap.
 ## Available formulae
 
 - **db48x** - RPL calculator simulators: DM42-style db48x and color DM32-style db50x ([source](https://github.com/c3d/db48x))
+- **satmux-flight** — Cut in-flight Wi-Fi latency with a short-lived Fly.io relay ([source](https://github.com/alexg0/satmux-flight))
 - **md2pdf** — Multi-engine Markdown to PDF converter ([source](https://github.com/alexg0/md2pdf))
 
 ## Install
@@ -12,6 +13,7 @@ Personal Homebrew tap.
 ```bash
 brew install alexg0/tap/md2pdf
 brew install alexg0/tap/db48x
+brew install alexg0/tap/satmux-flight
 ```
 
 The db48x formula installs both simulators by default. Launch them with `db48x`
