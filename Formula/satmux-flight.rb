@@ -17,9 +17,6 @@ class SatmuxFlight < Formula
     <<~EOS
       Run `satmux-flight doctor` to check your setup (Fly.io login, config and network)
       before your flight, then `satmux-flight up` to start.
-
-      No `satmux` alias is installed, because voska/satmux uses that command name.
-      To add one yourself: alias satmux=satmux-flight
     EOS
   end
 
