@@ -1,8 +1,8 @@
 class SatmuxFlight < Formula
   desc "Cut in-flight Wi-Fi latency with a short-lived relay on Fly.io"
   homepage "https://github.com/alexg0/satmux-flight"
-  url "https://github.com/alexg0/satmux-flight/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "2e8d9e42509d4f4b648cf89db24163a15e4abe2fda6e6028a5c7dd8d9677d386"
+  url "https://github.com/alexg0/satmux-flight/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "a64595fa307153d27acc554f2635f17c5a0a3ac7d2c24a47b5cd443c94145f2e"
   license "MIT"
 
   depends_on "go" => :build
